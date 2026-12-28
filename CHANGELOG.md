@@ -1,3 +1,9 @@
+## [8.1.2](https://github.com/todoist/todoist-cli/compare/v8.1.1...v8.1.2) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** update dependency marked to v18.4.4 ([#788](https://github.com/todoist/todoist-cli/issues/788)) ([ce35b0a](https://github.com/todoist/todoist-cli/commit/ce35b0acbdc8bc37df460c058987e5d4b7bf9114))
+
 ## [8.1.1](https://github.com/todoist/todoist-cli/compare/v8.1.0...v8.1.1) (2026-12-25)
 
 ### Bug Fixes
